@@ -1,0 +1,9 @@
+node_modules/
+dist/
+database/data/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+.env
+.DS_Store
+Thumbs.db

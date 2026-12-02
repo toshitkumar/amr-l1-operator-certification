@@ -1,0 +1,35 @@
+{
+  "name": "amr-l1-operator-certification",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AMR L1 Operator Certification – Interactive E-Learning Platform with xAPI 1.0.3 LRS Integration, Practical Safety Gate, PDF Certificates & Admin Portal",
+  "scripts": {
+    "dev:frontend": "vite",
+    "dev:backend": "node backend/server.js",
+    "build": "tsc -b && vite build",
+    "start": "node backend/server.js",
+    "test": "node --test backend/tests/api.test.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "lucide-react": "^0.468.0",
+    "pdfkit": "^0.16.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
