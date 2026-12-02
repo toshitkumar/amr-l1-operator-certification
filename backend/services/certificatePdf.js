@@ -178,6 +178,13 @@ export async function generateCertificatePdfBuffer(cert, verifyUrl, settings) {
       .fontSize(8)
       .text('SCAN TO VERIFY', W - 166, footerY + 89, { width: 92, align: 'center' });
 
+    // Bottom creator attribution strip
+    doc
+      .fillColor('#64748B')
+      .font('Helvetica-Bold')
+      .fontSize(8.5)
+      .text('Platform Created by Toshit Kumar', 0, H - 38, { align: 'center' });
+
     doc.end();
   });
 }

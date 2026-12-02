@@ -91,7 +91,9 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onLogin, onOpenVerify }) => 
         </div>
 
         <div className="mt-10 pt-6 border-t border-slate-800 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-400">
-          <span>GreyOrange-inspired Industrial Theme · Beginner / L1</span>
+          <span>
+            Created by <strong className="text-[#F26522]">Toshit Kumar</strong> · Industrial Robotics L1
+          </span>
           <button type="button" onClick={onOpenVerify} className="text-[#F26522] hover:underline font-semibold flex items-center gap-1.5">
             <ShieldCheck className="w-4 h-4" /> Public Certificate Verification Portal →
           </button>
@@ -212,6 +214,9 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onLogin, onOpenVerify }) => 
                 <div className="text-xs font-bold text-slate-900">Demo Admin</div>
                 <div className="text-[10px] text-slate-500">admin@amrl1.local</div>
               </button>
+            </div>
+            <div className="mt-4 pt-3 border-t border-slate-100 text-center text-[11px] font-semibold text-slate-500">
+              Created by <span className="text-[#F26522] font-bold">Toshit Kumar</span>
             </div>
           </div>
         </div>

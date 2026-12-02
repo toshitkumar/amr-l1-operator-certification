@@ -119,6 +119,10 @@ export const VerifyCertificatePage: React.FC<VerifyCertificatePageProps> = ({ in
           </div>
         </div>
       )}
+
+      <div className="text-center text-xs text-slate-500 pt-2">
+        AMR L1 Operator Certification Platform · <strong className="text-slate-800">Created by Toshit Kumar</strong>
+      </div>
     </div>
   );
 };

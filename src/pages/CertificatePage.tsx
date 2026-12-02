@@ -199,6 +199,9 @@ export const CertificatePage: React.FC<CertificatePageProps> = ({ summary, onRef
               </div>
             </div>
           </div>
+          <div className="pt-3 border-t border-slate-200/70 text-[11px] font-semibold text-slate-500">
+            Platform Created by <span className="text-[#141923] font-bold">Toshit Kumar</span>
+          </div>
         </div>
       </div>
     </div>

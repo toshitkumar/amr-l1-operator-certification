@@ -207,7 +207,7 @@ export const Layout: React.FC<LayoutProps> = ({
       </div>
 
       {/* User Footer */}
-      <div className="p-3 border-t border-slate-800 bg-[#0F131B]">
+      <div className="p-3 border-t border-slate-800 bg-[#0F131B] space-y-2.5">
         <div className="flex items-center justify-between gap-2">
           <div className="min-w-0">
             <div className="text-xs font-bold text-white truncate">{user.full_name}</div>
@@ -223,6 +223,9 @@ export const Layout: React.FC<LayoutProps> = ({
           >
             <LogOut className="w-4 h-4" />
           </button>
+        </div>
+        <div className="pt-2 border-t border-slate-800/80 text-[10px] text-center text-slate-400 font-semibold tracking-wide">
+          Created by <span className="text-[#F26522] font-bold">Toshit Kumar</span>
         </div>
       </div>
     </div>
@@ -257,6 +260,9 @@ export const Layout: React.FC<LayoutProps> = ({
                 <span className="hidden sm:inline-block text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-[#FFF3EC] text-[#F26522] border border-[#F26522]/30">
                   xAPI 1.0.3 Ready
                 </span>
+                <span className="hidden xl:inline-block text-[10px] font-bold px-2.5 py-0.5 rounded bg-[#141923] text-white">
+                  Created by <span className="text-[#F26522]">Toshit Kumar</span>
+                </span>
                 {isEmbedded && (
                   <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-200">
                     LMS Embedded
@@ -288,6 +294,13 @@ export const Layout: React.FC<LayoutProps> = ({
         </header>
 
         <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-6xl w-full mx-auto">{children}</main>
+
+        <footer className="border-t border-slate-200 bg-white px-4 sm:px-6 py-3 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-2 no-print">
+          <span>AMR L1 Operator Certification · Interactive Robotics E-Learning Platform</span>
+          <span className="font-bold text-slate-800">
+            Created by <span className="text-[#F26522]">Toshit Kumar</span>
+          </span>
+        </footer>
       </div>
     </div>
   );

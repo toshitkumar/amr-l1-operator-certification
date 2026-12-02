@@ -1,6 +1,8 @@
 # AMR L1 Operator Certification – Interactive E-Learning Platform
 
-**Live Interactive Demo:** https://toshitkumar.github.io/amr-l1-operator-certification/
+**Created by Toshit Kumar**  
+**Live Interactive Demo:** https://toshitkumar.github.io/amr-l1-operator-certification/  
+**Direct Windows GUI Launcher:** Double-click `Open-AMR-Certification-GUI.bat` (or `Start-AMR-Certification.bat`)
 
 A full-stack, production-ready interactive e-learning and certification platform for **Industrial Autonomous Mobile Robot (AMR) L1 Operators**, styled in an industrial charcoal & orange enterprise theme (inspired by GreyOrange warehouse robotics) with **2 Live Interactive Robot Simulators**, **xAPI 1.0.3** interoperability, server-side **A4 Landscape PDF digital certificates with QR verification**, a mandatory safety gate, and an Admin Analytics Portal.
 

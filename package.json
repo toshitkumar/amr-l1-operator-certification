@@ -1,6 +1,7 @@
 {
   "name": "amr-l1-operator-certification",
   "version": "1.0.0",
+  "author": "Toshit Kumar",
   "private": true,
   "type": "module",
   "description": "AMR L1 Operator Certification – Interactive E-Learning Platform with xAPI 1.0.3 LRS Integration, Practical Safety Gate, PDF Certificates & Admin Portal",
